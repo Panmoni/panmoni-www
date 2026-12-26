@@ -48,6 +48,6 @@
     }
   },
   "files": {
-    "ignore": ["node_modules", "dist", ".vscode", "*.log"]
+    "ignore": ["node_modules", "dist", "public/assets", ".vscode", "*.log"]
   }
 }
