@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/readex-pro':
-        specifier: ^5.0.8
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
       autoprefixer:
         specifier: ^10.4.17
         version: 10.7.1(postcss@8.5.35)
@@ -246,8 +246,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/readex-pro@5.3.1':
-    resolution: {integrity: sha512-tYuNncdsbfN/r/LyeiU7Qytq7TmNsEVBI1sjUPvEvYdUgUxrWYt9HDNWZMZuY9uBluQN2pV3g89U2xzhb1lBWw==}
+  '@fontsource-variable/readex-pro@6.0.1':
+    resolution: {integrity: sha512-Yv6jxeWwaX9+CeGlmdiZzVLJdXznYYRE1cOk9e+wg6gccNEcbaw0Sh02Ru+y61qaV3JABnk1xUUj4NsA3GwolQ==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -999,7 +999,7 @@ snapshots:
   '@esbuild/win32-x64@0.25.12':
     optional: true
 
-  '@fontsource-variable/readex-pro@5.3.1': {}
+  '@fontsource-variable/readex-pro@6.0.1': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
